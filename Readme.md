@@ -30,14 +30,6 @@ For each object, I showed the model many pictures and told it the correct label.
 
 “Supervised learning means the AI learns from examples that include both the data and the correct labels.”
 
-Edge Cases: Two Objects at Once
-When I hold two objects together (like spectacles and mobile):
-
-The AI predicts 67% spectacles and 32% mobile, showing it is confused.
-This happens because the model was trained on single-object images only, so it does not know how to handle multiple objects at the same time.
-The AI works best when only one object is shown at a time.
-This demonstrates an important point: AI is only as good as the data it is trained on. If unexpected situations occur, like multiple objects, the predictions can be inaccurate.
-
 What I Learned
 How AI learns from labeled images to classify real-world objects.
 How to train a "Nothing" class to handle empty frames correctly.
